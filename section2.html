@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SECTION 2</title>
+
+    <style>
+        *,
+        *::after,
+        *::before {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        #about {
+            display: flex;
+            flex-wrap: wrap;
+            background-color: #f3f3f3;
+            padding: 5% 7%;
+            justify-content: space-around;
+            color: #323450;
+        }
+
+        /*First div*/
+        #about .about-img {
+            width: 550px;
+        }
+
+        #about .about-img img {
+            width: 100%;
+        }
+
+        /*Second div*/
+        #about .about-text {
+            width: 560px;
+            padding-top: 5%;
+        }
+
+        #about .about-text h2 {
+            font-weight: 700;
+            font-size: 3rem;
+            margin-bottom: 30px;
+        }
+
+        #about .about-text p {
+            font-size: 1.1rem;
+            line-height: 1.5;
+            margin-bottom: 30px;
+        }
+
+        /*Avis*/
+        #about .about-text #note {
+            display: flex;
+            justify-content: space-evenly;
+            background-color: #EAEAEA;
+            padding: 3% 0;
+            margin-bottom: 50px;
+        }
+        #about .about-text #note hr{
+            border: 1px solid #323450;
+        }
+        #about .about-text #note h3{
+            text-align: center;
+            line-height: 2;
+            font-size: 1.5rem;
+        }
+        #about .about-text #note h4{
+            text-align: center;
+            font-size: 1.3rem;
+        }
+
+        /*Button*/
+        #about button {
+            background-color: #2F80ED;
+            border: none;
+            color: white;
+            font-family: sans-serif;
+            font-size: 1.2rem;
+            padding: 15px 25px;
+            position: relative;
+            transition: all .22s ease;
+            overflow: hidden;
+        }
+
+        #about button::after {
+            position: absolute;
+            content: '';
+            left: 50%;
+            top: 20%;
+            transition: all .55s ease;
+        }
+
+        #about button:hover::after {
+            transform: scale(11);
+            border-radius: 50%;
+            width: 10%;
+            height: 50%;
+            background-color: rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+    <section id="about">
+        <div class="about-img">
+            <img src="image/about-img.jpg" alt="">
+        </div>
+        <div class="about-text">
+            <h2>The future of designing starts here</h2>
+            <p>Stop wasting time and money designing and managing a website that doesn’t get results. Happiness
+                guaranteed, Stop wasting time and money designing and managing a website that doesn’t get results.
+                Happiness guaranteed,</p>
+            <div id="note">
+                <span>
+                    <h3>123M</h3>
+                    <h4>Happy Client</h4>
+                </span>
+                <hr>
+                <span>
+                    <h3>1434K</h3>
+                    <h4>Project Done</h4>
+                </span>
+                <hr>
+                <span>
+                    <h3>134K</h3>
+                    <h4>Award Win</h4>
+                </span>
+            </div>
+
+            <button>Learn More</button>
+        </div>
+    </section>
+</body>
+
+</html>

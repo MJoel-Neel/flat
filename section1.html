@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SECTION 1</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        #first-part {
+            font-family: sans-serif;
+            padding: 5% 0% 5% 4%;
+             box-sizing: border-box;
+             width: 100%;
+        }
+
+        #first-part h1 {
+            width: 460px;
+            font-size: 38px;
+            margin-bottom: 15px;
+            letter-spacing: .4px;
+            font-weight: 700;
+            color: #323450;
+        }
+
+        #first-part p {
+            width: 460px;
+            margin-bottom: 15px;
+            font-size: 16px;
+            word-wrap: break-word;
+            line-height: 24px;
+        }
+        .present-conatiner{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        .present-conatiner #text{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            width: 700px;
+            gap:10px;
+        }
+        .present-conatiner #text .block{
+            width: 320px;
+        }
+        .present-conatiner #text .block span{
+            display: block;
+            width: max-content;
+            height: max-content;
+            background-color: rgb(28, 191, 255);
+            border-radius: 10px;
+            padding: 10px;
+            margin-bottom: 20px;
+        }
+        .present-conatiner #text .block span i{
+            color: white;
+            font-size: 50px;
+        }
+        .present-conatiner #text .block h2{
+            margin-bottom: 15px;
+        }
+        .present-conatiner #text .block p{
+            width: 100%;
+        }
+        .present-conatiner #img img{
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <section id="first-part">
+        <h1>
+            The future of designing starts here
+        </h1>
+
+        <p>
+            Stop wasting time and money designing and managing a website that doesn’t get results. Happiness guaranteed!
+        </p>
+
+        <div class="present-conatiner">
+            <div id="text">
+                <div class="block">
+                    <span class="font">
+                        <i class="fa-solid fa-hexagon-nodes"></i>
+                    </span>
+                    <h2>Graphics Design</h2>
+                    <p>Short description for the ones who look for something new.</p>
+                </div>
+
+                <div class="block">
+                    <span class="font">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </span>
+                    <h2>UI/UX Design</h2>
+                    <p>Short description for the ones who look for something new.</p>
+                </div>
+
+                <div class="block">
+                    <span class="font">
+                        <i class="fa-brands fa-figma"></i>
+                    </span>
+                    <h2>Graphics Design</h2>
+                    <p>Short description for the ones who look for something new.</p>
+                </div>
+
+                <div class="block">
+                    <span class="font">
+                        <i class="fa-solid fa-display"></i>
+                    </span>
+                    <h2>Web Development</h2>
+                    <p>Short description for the ones who look for something new.</p>
+                </div>
+            </div>
+            <div id="img">
+                <img src="image/feature-2-1.svg" alt="">
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>

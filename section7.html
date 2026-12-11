@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SECTION FORMULAIRE</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        /**/
+                #form-section {
+            color: #585978;
+            background: #F3F3F3;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 20px;
+            justify-content: space-evenly;
+            padding: 2% 3% 2% 2%;
+            font-family: sans-serif;
+            padding: 6% 0;
+        }
+
+
+        /*Left part*/
+        #form-section form {
+            width: 600px;
+        }
+
+        #form-section form table {
+            width: 100%;
+        }
+
+        #form-section form table td {
+            font-size: 14px;
+            font-family: sans-serif;
+            font-variant: small-caps;
+            padding: 7px 0;
+        }
+
+        #form-section form table td.input {
+            border-radius: 5px;
+            border: 2px solid #bebfcb;
+        }
+
+        #form-section form table td input {
+            width: 90%;
+            font-family: sans-serif;
+            font-size: 16px;
+            padding: 8px 10px;
+            outline: none;
+            border: none;
+            background-color: transparent;
+        }
+
+        #form-section div#message {
+            width: 100%;
+            height: 120px;
+            position: relative;
+            border: 1px solid #a2a3b5;
+        }
+
+        #form-section div#message textarea {
+            width: 95%;
+            height: 100%;
+            padding: 5px 10px;
+            background-color: transparent;
+            border: none;
+            outline: none;
+            resize: none;
+            transition: all .22s ease;
+        }
+
+        #form-section div#message span {
+            position: absolute;
+            top: 10%;
+        }
+
+        #form-section div#message i {
+            font-size: 20px;
+        }
+
+
+        /*Right Part*/
+        #form-section div#info {
+            width: 450px;
+        }
+
+        #form-section div#info h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        #form-section div#info p {
+            font-size: 0.9rem;
+            margin-bottom: 25px;
+        }
+
+        #form-section div#info address {
+            font-style: normal;
+        }
+
+        #form-section div#info address span {
+            display: block;
+            font-size: 0.9rem;
+        }
+
+        #form-section div#info address span i {
+            text-align: center;
+            background-color: #2F80ED;
+            border-radius: 50%;
+            padding: 15px 26px 13px 15px;
+            color: white;
+            margin: 0px 5px 20px 0px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section id="form-section">
+        <form action="#">
+            <table>
+                <tr>
+                    <td><label for="nom">Name </label></td>
+                    <td><label for="email">Email </label></td>
+                </tr>
+                <tr>
+                    <td class="input">
+                        <input type="text" placeholder="Name" name="nom">
+                        <span><i class="fa-solid fa-user"></i></span>
+                    </td>
+                    <td class="input">
+                        <input type="text" placeholder="Email" name="email">
+                        <span> <i class="fa-solid fa-envelope"></i></span>
+                    </td>
+
+                </tr>
+                <!---->
+                <tr>
+                    <td><label for="number">Number </label></td>
+                    <td><label for="subject">Subject</label></td>
+                </tr>
+                <tr>
+                    <td class="input">
+                        <input type="tel" placeholder="Number" name="number">
+                        <span><i class="fa-solid fa-phone"></i></span>
+                    </td>
+                    <td class="input">
+                        <input type="text" placeholder="subject" name="subject">
+                        <span><i class="fa-solid fa-font"></i></span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2">Message</td>
+                </tr>
+            </table>
+            <div id="message">
+                <textarea name="message" id="mes" placeholder="Message" rows="3" maxlength="400" cols="50"></textarea>
+                <span><i class="fa-regular fa-comment"></i></span>
+            </div>
+
+
+        </form>
+
+
+
+        <div id="info">
+            <h2>Get in touch</h2>
+            <p>Stop wasting time and money designing and managing a website that doesn't get results. Happiness
+                guaranteed!</p>
+
+            <address>
+                <span>
+                    <i class="fa-solid fa-phone"></i>
+                    0045935674599874
+                </span>
+                <span>
+                    <i class="fa-solid fa-envelope"></i>
+                    mj-neel@gmail.devmaster
+                </span>
+                <span>
+                    <i class="fa-solid fa-location-dot"></i>
+                    doe's House, 13 road, pancake united country of Oceania
+                </span>
+            </address>
+        </div>
+
+    </section>
+
+</body>
+
+</html>
