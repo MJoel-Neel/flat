@@ -1,0 +1,11 @@
+{
+    "name": "mj-flat",
+    "version": "1.0.0",
+    "description": "MJ FLAT – site vitrine statique (HTML, CSS, JavaScript) avec thème clair/sombre. Projet de démonstration.",
+    "private": true,
+    "scripts": {
+        "start": "npx --yes http-server . -p 5501 -c-1 -o"
+    },
+    "keywords": ["landing-page", "html", "css", "javascript", "dark-mode", "responsive"],
+    "author": "MJ (https://github.com/MJoel-Neel)"
+}

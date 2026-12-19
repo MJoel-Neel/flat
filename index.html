@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MJ FLAT – Web design, UI/UX and development studio</title>
+    <meta name="description" content="MJ FLAT is a design and development studio: web design, UI/UX, prototyping and web development with simple, transparent pricing. Get in touch today.">
+    <meta name="author" content="MJ">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#2f80ed">
+    <meta name="color-scheme" content="light dark">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'self'; script-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <!-- SEO : remplacez https://mjoel-neel.github.io/flat/ par l'adresse réelle du site (voir docs/GUIDE_UTILISATION.md) -->
+    <link rel="canonical" href="https://mjoel-neel.github.io/flat/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MJ FLAT">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="MJ FLAT – Web design, UI/UX and development studio">
+    <meta property="og:description" content="Web design, UI/UX, prototyping and web development for brands that want results.">
+    <meta property="og:url" content="https://mjoel-neel.github.io/flat/">
+    <meta property="og:image" content="https://mjoel-neel.github.io/flat/images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="MJ FLAT logo and an illustration of a designer working on a website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MJ FLAT – Web design, UI/UX and development studio">
+    <meta name="twitter:description" content="Web design, UI/UX, prototyping and web development for brands that want results.">
+    <meta name="twitter:image" content="https://mjoel-neel.github.io/flat/images/og-image.png">
+
+    <!-- Favicons (remplaçables : voir docs/GUIDE_UTILISATION.md) -->
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js"></script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": "https://mjoel-neel.github.io/flat/#organization",
+                "name": "MJ FLAT",
+                "url": "https://mjoel-neel.github.io/flat/",
+                "sameAs": ["https://github.com/MJoel-Neel"],
+                "logo": "https://mjoel-neel.github.io/flat/icon-512.png",
+                "description": "Design and development studio: web design, UI/UX, prototyping and web development."
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://mjoel-neel.github.io/flat/#website",
+                "url": "https://mjoel-neel.github.io/flat/",
+                "name": "MJ FLAT",
+                "inLanguage": "en",
+                "publisher": { "@id": "https://mjoel-neel.github.io/flat/#organization" }
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "How long does a typical project take?",
+                        "acceptedAnswer": { "@type": "Answer", "text": "A basic website usually takes two to three weeks. Larger projects with custom development take four to eight weeks, depending on scope and feedback time." }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Can I change my plan later?",
+                        "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can move from one plan to another at any time and we only invoice the difference." }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Do you provide support after the launch?",
+                        "acceptedAnswer": { "@type": "Answer", "text": "Every plan includes a support period after delivery. Longer maintenance contracts are available on request." }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Which tools and technologies do you use?",
+                        "acceptedAnswer": { "@type": "Answer", "text": "We design in Figma and build with standard, lightweight web technologies (HTML, CSS and JavaScript) so your site stays fast and easy to maintain." }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "How do I get a quote?",
+                        "acceptedAnswer": { "@type": "Answer", "text": "Use the contact links at the bottom of the page (GitHub or LinkedIn) to get in touch." }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body>
+    <!-- Icônes : Font Awesome Free 7 (CC BY 4.0) – https://fontawesome.com/license/free -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+        <symbol id="i-facebook-f" viewBox="0 0 320 512"><path d="M80 299.3l0 212.7 116 0 0-212.7 86.5 0 18-97.8-104.5 0 0-34.6c0-51.7 20.3-71.5 72.7-71.5 16.3 0 29.4 .4 37 1.2l0-88.7C291.4 4 256.4 0 236.2 0 129.3 0 80 50.5 80 159.4l0 42.1-66 0 0 97.8 66 0z"/></symbol>
+        <symbol id="i-twitter" viewBox="0 0 512 512"><path d="M459.4 151.7c.3 4.5 .3 9.1 .3 13.6 0 138.7-105.6 298.6-298.6 298.6-59.5 0-114.7-17.2-161.1-47.1 8.4 1 16.6 1.3 25.3 1.3 49.1 0 94.2-16.6 130.3-44.8-46.1-1-84.8-31.2-98.1-72.8 6.5 1 13 1.6 19.8 1.6 9.4 0 18.8-1.3 27.6-3.6-48.1-9.7-84.1-52-84.1-103l0-1.3c14 7.8 30.2 12.7 47.4 13.3-28.3-18.8-46.8-51-46.8-87.4 0-19.5 5.2-37.4 14.3-53 51.7 63.7 129.3 105.3 216.4 109.8-1.6-7.8-2.6-15.9-2.6-24 0-57.8 46.8-104.9 104.9-104.9 30.2 0 57.5 12.7 76.7 33.1 23.7-4.5 46.5-13.3 66.6-25.3-7.8 24.4-24.4 44.8-46.1 57.8 21.1-2.3 41.6-8.1 60.4-16.2-14.3 20.8-32.2 39.3-52.6 54.3z"/></symbol>
+        <symbol id="i-instagram" viewBox="0 0 448 512"><path d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></symbol>
+        <symbol id="i-linkedin-in" viewBox="0 0 448 512"><path d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></symbol>
+        <symbol id="i-figma" viewBox="0 0 384 512"><path d="M14 95.8C14 42.9 56.9 0 109.8 0L274.2 0c52.9 0 95.8 42.9 95.8 95.8 0 33.5-17.2 63-43.2 80.1 26 17.1 43.2 46.6 43.2 80.1 0 52.9-42.9 95.8-95.8 95.8l-2.1 0c-24.8 0-47.4-9.4-64.4-24.9l0 88.3c0 53.6-44 96.8-97.4 96.8-52.8 0-96.3-42.8-96.3-95.8 0-33.5 17.2-63 43.2-80.1-26-17.1-43.2-46.6-43.2-80.1s17.2-63 43.2-80.1C31.2 158.8 14 129.3 14 95.8zm162.3 95.8l-66.5 0c-35.6 0-64.4 28.8-64.4 64.4 0 35.4 28.6 64.2 64 64.4l66.9 0 0-128.8zM207.7 256c0 35.6 28.8 64.4 64.4 64.4l2.1 0c35.6 0 64.4-28.8 64.4-64.4s-28.8-64.4-64.4-64.4l-2.1 0c-35.6 0-64.4 28.8-64.4 64.4zm-97.9 95.8l-.4 0c-35.4 .2-64 29-64 64.4s29.2 64.4 64.9 64.4c36.3 0 66-29.4 66-65.5l0-63.4-66.5 0zm0-320.4c-35.6 0-64.4 28.8-64.4 64.4s28.8 64.4 64.4 64.4l66.5 0 0-128.8-66.5 0zm97.9 128.8l66.5 0c35.6 0 64.4-28.8 64.4-64.4s-28.8-64.4-64.4-64.4l-66.5 0 0 128.8z"/></symbol>
+        <symbol id="i-hexagon-nodes" viewBox="0 0 448 512"><path d="M248 106.6c18.9-9 32-28.3 32-50.6c0-30.9-25.1-56-56-56s-56 25.1-56 56c0 22.3 13.1 41.6 32 50.6l0 98.8c-2.8 1.3-5.5 2.9-8 4.7l-80.1-45.8c1.6-20.8-8.6-41.6-27.9-52.8C57.2 96 23 105.2 7.5 132S1.2 193 28 208.5c1.3 .8 2.6 1.5 4 2.1l0 90.8c-1.3 .6-2.7 1.3-4 2.1C1.2 319-8 353.2 7.5 380S57.2 416 84 400.5c19.3-11.1 29.4-32 27.8-52.8l50.5-28.9c-11.5-11.2-19.9-25.6-23.8-41.7L88 306.1c-2.6-1.8-5.2-3.3-8-4.7l0-90.8c2.8-1.3 5.5-2.9 8-4.7l80.1 45.8c-.1 1.4-.2 2.8-.2 4.3c0 22.3 13.1 41.6 32 50.6l0 98.8c-18.9 9-32 28.3-32 50.6c0 30.9 25.1 56 56 56s56-25.1 56-56c0-22.3-13.1-41.6-32-50.6l0-98.8c2.8-1.3 5.5-2.9 8-4.7l80.1 45.8c-1.6 20.8 8.6 41.6 27.8 52.8c26.8 15.5 61 6.3 76.5-20.5s6.3-61-20.5-76.5c-1.3-.8-2.7-1.5-4-2.1l0-90.8c1.4-.6 2.7-1.3 4-2.1c26.8-15.5 36-49.7 20.5-76.5S390.8 96 364 111.5c-19.3 11.1-29.4 32-27.8 52.8l-50.6 28.9c11.5 11.2 19.9 25.6 23.8 41.7L360 205.9c2.6 1.8 5.2 3.3 8 4.7l0 90.8c-2.8 1.3-5.5 2.9-8 4.6l-80.1-45.8c.1-1.4 .2-2.8 .2-4.3c0-22.3-13.1-41.6-32-50.6l0-98.8z"/></symbol>
+        <symbol id="i-layer-group" viewBox="0 0 512 512"><path d="M232.5 5.2c14.9-6.9 32.1-6.9 47 0l218.6 101c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L13.9 149.8C5.4 145.8 0 137.3 0 128s5.4-17.9 13.9-21.8L232.5 5.2zM48.1 218.4l164.3 75.9c27.7 12.8 59.6 12.8 87.3 0l164.3-75.9 34.1 15.8c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L13.9 277.8C5.4 273.8 0 265.3 0 256s5.4-17.9 13.9-21.8l34.1-15.8zM13.9 362.2l34.1-15.8 164.3 75.9c27.7 12.8 59.6 12.8 87.3 0l164.3-75.9 34.1 15.8c8.5 3.9 13.9 12.4 13.9 21.8s-5.4 17.9-13.9 21.8l-218.6 101c-14.9 6.9-32.1 6.9-47 0L13.9 405.8C5.4 401.8 0 393.3 0 384s5.4-17.9 13.9-21.8z"/></symbol>
+        <symbol id="i-display" viewBox="0 0 512 512"><path d="M448 96l0 256-384 0 0-256 384 0zM64 32C28.7 32 0 60.7 0 96L0 352c0 35.3 28.7 64 64 64l144 0-16 48-72 0c-13.3 0-24 10.7-24 24s10.7 24 24 24l272 0c13.3 0 24-10.7 24-24s-10.7-24-24-24l-72 0-16-48 144 0c35.3 0 64-28.7 64-64l0-256c0-35.3-28.7-64-64-64L64 32z"/></symbol>
+        <symbol id="i-user" viewBox="0 0 448 512"><path d="M224 248a120 120 0 1 0 0-240 120 120 0 1 0 0 240zm-29.7 56C95.8 304 16 383.8 16 482.3 16 498.7 29.3 512 45.7 512l356.6 0c16.4 0 29.7-13.3 29.7-29.7 0-98.5-79.8-178.3-178.3-178.3l-59.4 0z"/></symbol>
+        <symbol id="i-envelope" viewBox="0 0 512 512"><path d="M48 64c-26.5 0-48 21.5-48 48 0 15.1 7.1 29.3 19.2 38.4l208 156c17.1 12.8 40.5 12.8 57.6 0l208-156c12.1-9.1 19.2-23.3 19.2-38.4 0-26.5-21.5-48-48-48L48 64zM0 196L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-188-198.4 148.8c-34.1 25.6-81.1 25.6-115.2 0L0 196z"/></symbol>
+        <symbol id="i-phone" viewBox="0 0 512 512"><path d="M160.2 25C152.3 6.1 131.7-3.9 112.1 1.4l-5.5 1.5c-64.6 17.6-119.8 80.2-103.7 156.4 37.1 175 174.8 312.7 349.8 349.8 76.3 16.2 138.8-39.1 156.4-103.7l1.5-5.5c5.4-19.7-4.7-40.3-23.5-48.1l-97.3-40.5c-16.5-6.9-35.6-2.1-47 11.8l-38.6 47.2C233.9 335.4 177.3 277 144.8 205.3L189 169.3c13.9-11.3 18.6-30.4 11.8-47L160.2 25z"/></symbol>
+        <symbol id="i-font" viewBox="0 0 512 512"><path d="M285.1 50.7C279.9 39.3 268.5 32 256 32s-23.9 7.3-29.1 18.7L59.5 416 48 416c-17.7 0-32 14.3-32 32s14.3 32 32 32l88 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-6.1 0 22-48 208.3 0 22 48-6.1 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l88 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-11.5 0-167.4-365.3zM330.8 304L181.2 304 256 140.8 330.8 304z"/></symbol>
+        <symbol id="i-location-dot" viewBox="0 0 384 512"><path d="M0 188.6C0 84.4 86 0 192 0S384 84.4 384 188.6c0 119.3-120.2 262.3-170.4 316.8-11.8 12.8-31.5 12.8-43.3 0-50.2-54.5-170.4-197.5-170.4-316.8zM192 256a64 64 0 1 0 0-128 64 64 0 1 0 0 128z"/></symbol>
+        <symbol id="i-arrow-up" viewBox="0 0 384 512"><path d="M214.6 9.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 109.3 160 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-370.7 105.4 105.4c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"/></symbol>
+        <symbol id="i-bars" viewBox="0 0 448 512"><path d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/></symbol>
+        <symbol id="i-xmark" viewBox="0 0 384 512"><path d="M55.1 73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L147.2 256 9.9 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192.5 301.3 329.9 438.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.8 256 375.1 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192.5 210.7 55.1 73.4z"/></symbol>
+        <symbol id="i-chevron-down" viewBox="0 0 448 512"><path d="M201.4 406.6c12.5 12.5 32.8 12.5 45.3 0l192-192c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 338.7 54.6 169.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l192 192z"/></symbol>
+        <symbol id="i-pen-ruler" viewBox="0 0 512 512"><path d="M404 0c19.2 0 37.6 7.6 51.1 21.2l35.7 35.7C504.4 70.4 512 88.8 512 108s-7.6 37.6-21.2 51.1L445.9 204 308 66.1 352.9 21.2C366.4 7.6 384.8 0 404 0zM58.9 315.1L274.1 100 412 237.9 196.9 453.1c-10.7 10.7-24.1 18.5-38.7 22.6L30.4 511.1c-8.3 2.3-17.3 0-23.4-6.2s-8.5-15.1-6.2-23.4L36.4 353.8c4.1-14.6 11.8-27.9 22.6-38.7zM225.4 80.8L80.8 225.4 11.7 156.3c-15.6-15.6-15.6-40.9 0-56.6l88-88c15.6-15.6 40.9-15.6 56.6 0l5.9 5.9-56.3 56.3c-7.8 7.8-7.8 20.5 0 28.3s20.5 7.8 28.3 0l56.3-56.3 34.9 34.9zM431.2 286.6l34.9 34.9-56.3 56.3c-7.8 7.8-7.8 20.5 0 28.3s20.5 7.8 28.3 0l56.3-56.3 5.9 5.9c15.6 15.6 15.6 40.9 0 56.6l-88 88c-15.6 15.6-40.9 15.6-56.6 0l-69.1-69.1 144.6-144.6z"/></symbol>
+        <symbol id="i-circle-check" viewBox="0 0 512 512"><path d="M256 512a256 256 0 1 1 0-512 256 256 0 1 1 0 512zm0-464a208 208 0 1 0 0 416 208 208 0 1 0 0-416zm70.7 121.9c7.8-10.7 22.8-13.1 33.5-5.3 10.7 7.8 13.1 22.8 5.3 33.5L243.4 366.1c-4.1 5.7-10.5 9.3-17.5 9.8-7 .5-13.9-2-18.8-6.9l-55.9-55.9c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l36 36 105.6-145.2z"/></symbol>
+        <symbol id="i-comment" viewBox="0 0 512 512"><path d="M51.9 384.9C19.3 344.6 0 294.4 0 240 0 107.5 114.6 0 256 0S512 107.5 512 240 397.4 480 256 480c-36.5 0-71.2-7.2-102.6-20L37 509.9c-3.7 1.6-7.5 2.1-11.5 2.1-14.1 0-25.5-11.4-25.5-25.5 0-4.3 1.1-8.5 3.1-12.2l48.8-89.4zm37.3-30.2c12.2 15.1 14.1 36.1 4.8 53.2l-18 33.1 58.5-25.1c11.8-5.1 25.2-5.2 37.1-.3 25.7 10.5 54.2 16.4 84.3 16.4 117.8 0 208-88.8 208-192S373.8 48 256 48 48 136.8 48 240c0 42.8 15.1 82.4 41.2 114.7z"/></symbol>
+        <symbol id="i-github" viewBox="0 0 512 512"><path d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"/></symbol>
+        <symbol id="i-arrow-up-right-from-square" viewBox="0 0 512 512"><path d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l82.7 0-201.4 201.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3 448 192c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160c0-17.7-14.3-32-32-32L320 0zM80 96C35.8 96 0 131.8 0 176L0 432c0 44.2 35.8 80 80 80l256 0c44.2 0 80-35.8 80-80l0-80c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 80c0 8.8-7.2 16-16 16L80 448c-8.8 0-16-7.2-16-16l0-256c0-8.8 7.2-16 16-16l80 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L80 96z"/></symbol>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#home" aria-label="MJ FLAT – back to top">
+                <img src="images/logo-mark.svg" alt="" width="36" height="36">
+                <span class="brand-name">MJ <b>FLAT</b></span>
+            </a>
+            <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a class="btn btn-small" href="#pricing">Get Started</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark theme" title="Switch between light and dark theme"></button>
+                <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open the menu">
+                    <svg class="icon icon-open" aria-hidden="true" focusable="false"><use href="#i-bars"/></svg>
+                    <svg class="icon icon-close" aria-hidden="true" focusable="false"><use href="#i-xmark"/></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-text reveal">
+                    <p class="eyebrow">Design &amp; development studio</p>
+                    <h1 id="hero-title">We build websites that get results</h1>
+                    <p class="lead">From the first sketch to the launch, we design and develop fast, beautiful and easy-to-use websites for brands that want to grow.</p>
+                    <div class="hero-actions">
+                        <a class="btn" href="#contact">Get in touch</a>
+                        <a class="btn btn-outline" href="#services">Our services</a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal">
+                    <img class="hero-pattern" src="images/pattern.svg" alt="" width="140" height="110">
+                    <img class="hero-img" src="images/hero-img.svg" alt="Illustration of a designer drawing a vector curve on a large screen" width="500" height="560" fetchpriority="high">
+                </div>
+            </div>
+        </section>
+
+        <!-- Partenaires -->
+        <section class="partners" aria-labelledby="partners-title">
+            <div class="container">
+                <h2 id="partners-title" class="visually-hidden">Brands that trust us</h2>
+                <div class="partners-logos reveal">
+                    <img src="images/partners.svg" alt="Logos of partner brands" width="1100" height="120" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="section" id="services" aria-labelledby="services-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <h2 id="services-title">Our services</h2>
+                    <p>Stop wasting time and money designing and managing a website that doesn’t get results. Happiness guaranteed!</p>
+                </div>
+                <div class="services-grid">
+                    <ul class="services-list">
+                        <li class="service reveal">
+                            <span class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-hexagon-nodes"/></svg></span>
+                            <h3>Graphics Design</h3>
+                            <p>Logos, brand identities and visuals that make your business instantly recognisable.</p>
+                        </li>
+                        <li class="service reveal">
+                            <span class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-layer-group"/></svg></span>
+                            <h3>UI/UX Design</h3>
+                            <p>Clear, intuitive interfaces designed around what your visitors actually need.</p>
+                        </li>
+                        <li class="service reveal">
+                            <span class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-figma"/></svg></span>
+                            <h3>Prototyping</h3>
+                            <p>Interactive Figma prototypes to test and validate ideas before any code is written.</p>
+                        </li>
+                        <li class="service reveal">
+                            <span class="service-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-display"/></svg></span>
+                            <h3>Web Development</h3>
+                            <p>Fast, responsive and accessible websites built with clean, maintainable code.</p>
+                        </li>
+                    </ul>
+                    <img class="services-img reveal" src="images/services-illustration.svg" alt="Illustration of a team building a website together" width="500" height="480" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- À propos -->
+        <section class="section section-alt" id="about" aria-labelledby="about-title">
+            <div class="container about-grid">
+                <picture class="about-img reveal">
+                    <source srcset="images/about-img.webp" type="image/webp">
+                    <img src="images/about-img.jpg" alt="Our team working together in the studio" width="537" height="579" loading="lazy">
+                </picture>
+                <div class="about-text reveal">
+                    <h2 id="about-title">The future of designing starts here</h2>
+                    <p>Stop wasting time and money designing and managing a website that doesn’t get results. We combine strategy, design and code in one small team, so every decision serves your goals and your budget.</p>
+                    <ul class="stats">
+                        <li><strong>1.2K+</strong><span>Happy Clients</span></li>
+                        <li><strong>3.4K+</strong><span>Projects Done</span></li>
+                        <li><strong>134</strong><span>Awards Won</span></li>
+                    </ul>
+                    <a class="btn" href="#contact">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tarifs -->
+        <section class="section" id="pricing" aria-labelledby="pricing-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <h2 id="pricing-title">Pricing Plan</h2>
+                    <p>Simple, transparent prices. Pick the plan that fits your project and upgrade whenever you need.</p>
+                </div>
+                <div class="pricing-grid">
+                    <article class="plan reveal">
+                        <img class="plan-img" src="images/pricing-1.svg" alt="" width="120" height="120" loading="lazy">
+                        <p class="plan-level">Basic Design</p>
+                        <h3>Web Design</h3>
+                        <p class="plan-price">$29.00</p>
+                        <ul class="plan-features">
+                            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg> Carefully crafted components</li>
+                            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg> Amazing page examples</li>
+                            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg> Super friendly support team</li>
+                            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg> Awesome support</li>
+                        </ul>
+                        <a class="btn" href="#contact">Get Started<span class="visually-hidden"> with the Basic Design plan</span></a>
+                    </article>
+                    <article class="plan plan-featured reveal">
+                        <span class="plan-badge">Popular</span>
+                        <img class="plan-img" src="images/pricing-2.svg" alt="" width="120" height="120" loading="lazy">
+                        <p class="plan-level">Standard Design</p>
+                        <h3>Web Development</h3>
+                        <p class="plan-price">$89.00</p>
+                        <ul class="plan-features">
+                            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg> Carefully crafted components</li>
+                            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg> Amazing page examples</li>
+                            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg> Super friendly support team</li>
+                            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg> Awesome support</li>
+                        </ul>
+                        <a class="btn" href="#contact">Get Started<span class="visually-hidden"> with the Standard Design plan</span></a>
+                    </article>
+                    <article class="plan reveal">
+                        <img class="plan-img" src="images/pricing-3.svg" alt="" width="120" height="120" loading="lazy">
+                        <p class="plan-level">Pro Design</p>
+                        <h3>Design &amp; Develop</h3>
+                        <p class="plan-price">$199.00</p>
+                        <ul class="plan-features">
+                            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg> Carefully crafted components</li>
+                            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg> Amazing page examples</li>
+                            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg> Super friendly support team</li>
+                            <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-circle-check"/></svg> Awesome support</li>
+                        </ul>
+                        <a class="btn" href="#contact">Get Started<span class="visually-hidden"> with the Pro Design plan</span></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Équipe -->
+        <section class="section section-team" id="team" aria-labelledby="team-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <h2 id="team-title">Our Team</h2>
+                    <p>A small team of designers and developers who care about the details.</p>
+                </div>
+                <div class="team-grid">
+                    <article class="member reveal">
+                        <img src="images/team-1.svg" alt="Placeholder portrait of John Doe" width="200" height="200" loading="lazy">
+                        <h3>John Doe</h3>
+                        <p>Product Designer</p>
+                        <ul class="social" aria-label="John Doe on social media">
+                            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="John Doe on Facebook"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-facebook-f"/></svg></a></li>
+                            <li><a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="John Doe on Twitter"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-twitter"/></svg></a></li>
+                            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="John Doe on Instagram"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg></a></li>
+                            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="John Doe on LinkedIn"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin-in"/></svg></a></li>
+                        </ul>
+                    </article>
+                    <article class="member reveal">
+                        <img src="images/team-2.svg" alt="Placeholder portrait of David Endow" width="200" height="200" loading="lazy">
+                        <h3>David Endow</h3>
+                        <p>Creative Designer</p>
+                        <ul class="social" aria-label="David Endow on social media">
+                            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="David Endow on Facebook"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-facebook-f"/></svg></a></li>
+                            <li><a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="David Endow on Twitter"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-twitter"/></svg></a></li>
+                            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="David Endow on Instagram"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg></a></li>
+                            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="David Endow on LinkedIn"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin-in"/></svg></a></li>
+                        </ul>
+                    </article>
+                    <article class="member reveal">
+                        <img src="images/team-3.svg" alt="Placeholder portrait of Jonathon Smith" width="200" height="200" loading="lazy">
+                        <h3>Jonathon Smith</h3>
+                        <p>Brand Designer</p>
+                        <ul class="social" aria-label="Jonathon Smith on social media">
+                            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Jonathon Smith on Facebook"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-facebook-f"/></svg></a></li>
+                            <li><a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Jonathon Smith on Twitter"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-twitter"/></svg></a></li>
+                            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Jonathon Smith on Instagram"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg></a></li>
+                            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Jonathon Smith on LinkedIn"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin-in"/></svg></a></li>
+                        </ul>
+                    </article>
+                    <article class="member reveal">
+                        <img src="images/team-4.svg" alt="Placeholder portrait of Gray Simon" width="200" height="200" loading="lazy">
+                        <h3>Gray Simon</h3>
+                        <p>Frontend Developer</p>
+                        <ul class="social" aria-label="Gray Simon on social media">
+                            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Gray Simon on Facebook"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-facebook-f"/></svg></a></li>
+                            <li><a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Gray Simon on Twitter"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-twitter"/></svg></a></li>
+                            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Gray Simon on Instagram"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg></a></li>
+                            <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Gray Simon on LinkedIn"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin-in"/></svg></a></li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" id="faq" aria-labelledby="faq-title">
+            <div class="container container-narrow">
+                <div class="section-head reveal">
+                    <h2 id="faq-title">Frequently asked questions</h2>
+                    <p>Can’t find your answer? Reach out through the contact links below.</p>
+                </div>
+                <div class="faq-list reveal">
+                    <details>
+                        <summary>How long does a typical project take?</summary>
+                        <p>A basic website usually takes two to three weeks. Larger projects with custom development take four to eight weeks, depending on scope and feedback time.</p>
+                    </details>
+                    <details>
+                        <summary>Can I change my plan later?</summary>
+                        <p>Yes. You can move from one plan to another at any time and we only invoice the difference.</p>
+                    </details>
+                    <details>
+                        <summary>Do you provide support after the launch?</summary>
+                        <p>Every plan includes a support period after delivery. Longer maintenance contracts are available on request.</p>
+                    </details>
+                    <details>
+                        <summary>Which tools and technologies do you use?</summary>
+                        <p>We design in Figma and build with standard, lightweight web technologies (HTML, CSS and JavaScript) so your site stays fast and easy to maintain.</p>
+                    </details>
+                    <details>
+                        <summary>How do I get a quote?</summary>
+                        <p>Use the contact links at the bottom of the page (GitHub or LinkedIn) to get in touch.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appel à l'action -->
+        <section class="cta" aria-labelledby="cta-title">
+            <div class="container cta-inner reveal">
+                <h2 id="cta-title">Ready to start your project?</h2>
+                <p>Tell us about your idea, we would love to hear it.</p>
+                <a class="btn btn-light" href="#contact">Contact us</a>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <h2 id="contact-title">Let’s stay in touch</h2>
+                    <p>Find my profiles and repositories online.</p>
+                </div>
+                <div class="contact-card reveal">
+                    <div class="contact-copy">
+                        <p class="eyebrow-line">Get in touch</p>
+                        <h3>A question or an opportunity?</h3>
+                        <p>You can browse my professional profiles and published work online through the links on this card.</p>
+                    </div>
+                    <ul class="contact-links">
+                        <li>
+                            <a href="https://github.com/MJoel-Neel" target="_blank" rel="noopener noreferrer">
+                                <span class="contact-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-github"/></svg></span>
+                                <span class="contact-text"><strong>GitHub</strong><span>Code and repositories</span></span>
+                                <svg class="icon contact-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right-from-square"/></svg>
+                                <span class="visually-hidden">(opens in a new tab)</span>
+                            </a>
+                        </li>
+                        <li>
+                            <!-- TODO : remplacez par l'adresse de votre profil LinkedIn -->
+                            <a href="https://www.linkedin.com/in/joel-allohan" target="_blank" rel="noopener noreferrer">
+                                <span class="contact-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin-in"/></svg></span>
+                                <span class="contact-text"><strong>LinkedIn</strong><span>Professional profile</span></span>
+                                <svg class="icon contact-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right-from-square"/></svg>
+                                <span class="visually-hidden">(opens in a new tab)</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <p class="contact-note">Links open in a new tab.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a class="brand footer-logo" href="#home" aria-label="MJ FLAT – back to top"><img src="images/logo-mark.svg" alt="" width="36" height="36" loading="lazy"><span class="brand-name">MJ <b>FLAT</b></span></a>
+                    <p>A personal showcase project: web design, UI/UX and development, with a light and a dark theme.</p>
+                    <ul class="social social-footer" aria-label="MJ FLAT on social media">
+                        <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="MJ FLAT on Facebook"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-facebook-f"/></svg></a></li>
+                        <li><a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="MJ FLAT on Twitter"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-twitter"/></svg></a></li>
+                        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="MJ FLAT on Instagram"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-instagram"/></svg></a></li>
+                        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="MJ FLAT on LinkedIn"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-linkedin-in"/></svg></a></li>
+                    </ul>
+                </div>
+                <nav class="footer-col" aria-labelledby="foot-quick">
+                    <h2 class="foot-title" id="foot-quick">Quick Links</h2>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-col" aria-labelledby="foot-services">
+                    <h2 class="foot-title" id="foot-services">Services</h2>
+                    <ul>
+                        <li><a href="#services">Web Design</a></li>
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">SEO Optimization</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </nav>
+                <nav class="footer-col" aria-labelledby="foot-help">
+                    <h2 class="foot-title" id="foot-help">Help &amp; Support</h2>
+                    <ul>
+                        <li><a href="#contact">Support Center</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <hr>
+            <p class="copyright">© <span id="year">2026</span> MJ FLAT. Designed and developed by <a href="https://github.com/MJoel-Neel" target="_blank" rel="noopener noreferrer">MJ</a>.</p>
+            <p class="credit">Fictional demo project. Design inspired by the free “Flat” template by <a href="https://preview.themewagon.com/Flat/" target="_blank" rel="noopener noreferrer">UIdeck, distributed by ThemeWagon</a>; this version has its own code, light/dark theme and visual changes.</p>
+        </div>
+    </footer>
+
+    <a class="to-top" href="#home" aria-label="Back to top" hidden>
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up"/></svg>
+    </a>
+</body>
+
+</html>

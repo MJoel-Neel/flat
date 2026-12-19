@@ -1,0 +1,49 @@
+# ---- Système d'exploitation ----
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+*.lnk
+
+# ---- Éditeurs / IDE (on garde .vscode/settings.json : port de Live Server) ----
+.idea/
+*.swp
+*.swo
+*~
+.vscode/*
+!.vscode/settings.json
+*.code-workspace
+
+# ---- Node.js / npm (si vous ajoutez des outils de build) ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.eslintcache
+.stylelintcache
+
+# ---- Sorties de build et caches ----
+dist/
+build/
+.cache/
+.parcel-cache/
+.sass-cache/
+*.map
+
+# ---- Secrets et configuration locale ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+
+# ---- Journaux, fichiers temporaires et archives ----
+*.log
+*.tmp
+*.temp
+*.bak
+*.zip
+coverage/
